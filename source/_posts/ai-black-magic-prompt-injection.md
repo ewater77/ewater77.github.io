@@ -14,7 +14,7 @@ slug: ai-black-magic-prompt-injection
 categories:
     - 資訊安全
 noticeOutdate: false
-cover: /images/ai-black-magic-prompt-injection/cover.gif
+cover: /images/ai-black-magic-prompt-injection/deceive-with-mana.gif
 ---
 ISDA 一直推廣的 Wargame 在 AI 興起之後也開始有一些 AI 的 Wargame 出現，之前有先解 Lakera 的甘道夫的關卡，結果突然關卡就關閉了，害我準備的教材進度一下子就歸零(哭暈)，不過慶幸地反而讓我發現這個很棒的 PromptTrace，不像甘道夫只有取得秘密的情境，PromptTrace 從取得密碼、RAG、利用工具等情境都有，非常有趣。後來在公司就用 [PromptTrace](https://prompttrace.airedlab.com/labs) 辦了一場 AI 資安分享會，接著就把簡報轉成文章分享出來了。
 
