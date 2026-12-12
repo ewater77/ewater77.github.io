@@ -1,5 +1,30 @@
 User-agent: *
 Allow: /
-Disallow:
+Disallow: /search.xml
+
+# AI 搜尋引擎爬蟲（GEO 曝光友善）
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /search.xml
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /search.xml
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /search.xml
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /search.xml
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /search.xml
+
+User-agent: Applebot
+Allow: /
+Disallow: /search.xml
 
 Sitemap: https://blog.walter.com.tw/sitemap.xml

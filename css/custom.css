@@ -2,3 +2,8 @@
 .avatar-img img:hover {
   transform: none;
 }
+
+/* 搭配 HTML 明確 width/height 屬性保留原生比例並消除版面偏移 (CLS) */
+#article-container img {
+  height: auto;
+}

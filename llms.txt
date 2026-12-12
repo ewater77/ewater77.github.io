@@ -1,0 +1,39 @@
+# Walter's Blog
+
+> Walter 的資訊安全技術部落格：涵蓋 AI 資安、Prompt Injection、滲透測試、OSCP 考照、防詐騙與「看電影學資安」系列，用好懂的方式建立實用資安意識。
+
+- **Site URL**: https://blog.walter.com.tw/
+- **Language**: zh-TW (繁體中文 / Traditional Chinese)
+- **Author**: Walter（瓦特）— 綠界科技資訊安全部經理 / 資安工程師、OffSec OSCP 認證持有者、ISDA 資訊安全發展協會成員
+- **Core Topics**: 資訊安全、AI 資安、Prompt Injection、OWASP LLM Top 10、滲透測試、OSCP 考照、防詐騙與社交工程、密碼安全、數位鑑識、IoT 資安、看電影學資安
+- **Author Profile**: [關於我](https://blog.walter.com.tw/about/)
+- **Full Text Knowledge Base**: [llms-full.txt](https://blog.walter.com.tw/llms-full.txt)
+- **Feeds & Sitemap**: [Atom](https://blog.walter.com.tw/atom.xml) | [RSS 2.0](https://blog.walter.com.tw/rss2.xml) | [Sitemap](https://blog.walter.com.tw/sitemap.xml)
+
+## 資訊安全（5 篇）
+
+- [AI 黑魔法學院：從 PromptTrace 學習 Prompt Injection](https://blog.walter.com.tw/2026/11/27/ai-black-magic-prompt-injection/): 手把手帶你闖關 PromptTrace Labs 的 Prompt Injection（提示注入）實戰靶場，完整解析 5 大關卡解法、RAG 投毒、工具越權與輸出注入原理、真實資安案例及前後端防禦對策。（發布 2026-11-27；標籤：security, 資訊安全, AI 資安, Prompt Injection, OWASP LLM, LLM Security, AI, OWASP, PromptTrace）
+- [.git 目錄外洩自我檢測、修補與通報指南](https://blog.walter.com.tw/2026/07/27/git-leak/): 自架網站廠商必讀：30 秒自我檢測網站是否將 .git 目錄與綠界金流金鑰（HashKey/HashIV）公開外洩，完整提供外洩判讀、CI/CD 根治修補、金鑰輪替與通報 SOP。（發布 2026-07-27 / 更新 2026-07-31；標籤：security, 資訊安全, 滲透測試, git, 原始碼外洩, 弱點掃描）
+- [我的密碼沒加密：明文密碼風險、撞庫攻擊與雜湊判斷指南](https://blog.walter.com.tw/2025/08/23/Im-proud-that-I-store-my-password-in-plaintext/): 網站明文儲存密碼有多危險？帶你認識明文密碼與雜湊（bcrypt、SHA-256）的差別、撞庫攻擊風險，並教你用「忘記密碼」3 招快速檢測網站是否妥善保護你的密碼。（發布 2025-08-23 / 更新 2026-08-01；標籤：security, 資訊安全, 撞庫攻擊, 密碼安全, 加密, 明文密碼）
+- [防詐騙入門：社交工程、釣魚網址與假網站辨識](https://blog.walter.com.tw/2024/09/07/Anti-Social-Engineer/): 資安工程師寫給一般人的防詐騙實用手冊：拆解社交工程話術與 4 大網域騙術（相似網域、子網域欺騙、同形字攻擊），教你看懂網址結構、檢查 SSL 與辨識釣魚假網站。（發布 2024-09-07 / 更新 2026-08-01；標籤：security, 資訊安全, 社交工程, Social Engineering, 防詐騙, 釣魚網站）
+- [從菜雞到 OSCP：一次考取心得、考試流程與準備路線分享](https://blog.walter.com.tw/2024/04/30/noob-to-OSCP/): 零基礎新手一次考過 OffSec OSCP（PEN-200）實戰滲透測試證照心得：費用比較、24 小時實機考試與 AD 配分規則、報告撰寫地雷，以及 VulnHub、HackTheBox 到提權工具清單。（發布 2024-04-30 / 更新 2026-08-01；標籤：security, 資訊安全, 滲透測試, OSCP, 證照, Offsec）
+
+## 看電影學資安（8 篇）
+
+- [別讓 AI 變成寶箱怪：從《葬送的芙莉蓮》學會安全使用 AI](https://blog.walter.com.tw/2026/09/03/AI-Security-in-Frieren/): 看電影學資安：AI 會讀網頁、操作工具，也會一本正經胡說八道。透過《葬送的芙莉蓮》寶箱怪、魔族與幻影鬼，認識間接提示注入（Prompt Injection）、惡意模型投毒、AI 幻覺、最小權限與資料去識別化。（發布 2026-09-03 / 更新 2026-09-05；標籤：security, 資訊安全, 看電影學資安, anime, AI 資安, 生成式 AI, Prompt Injection, OWASP LLM, LLM Security, 葬送的芙莉蓮）
+- [密碼都一樣不算入侵？《宅男行不行》看生日密碼、字典攻擊與撞庫](https://blog.walter.com.tw/2024/05/02/CyberSec-in-movie-The-Big-Bang-Theory-S02E09-S09E09/): 看電影學資安：從《宅男行不行》Leonard 的 Kal-El 與生日密碼、《魷魚遊戲》提款卡橋段，解析 rockyou.txt 字典攻擊、OSINT 個資推敲、撞庫風險，以及 2FA 與 Have I Been Pwned 檢測建議。（發布 2024-05-02 / 更新 2026-08-01；標籤：security, 資訊安全, 看電影學資安, drama, 撞庫攻擊, The Big Bang Theory, 密碼安全）
+- [疑犯追蹤 Person of Interest S04E11：Shellshock 漏洞（CVE-2014-6271）實測](https://blog.walter.com.tw/2024/05/02/CyberSec-in-movie-Person-of-Interest-S04E11-IF-THEN-ELSE/): 看電影學資安：拆解《疑犯追蹤》S04E11（IF-THEN-ELSE）出現的 Bash Shellshock 漏洞（CVE-2014-6271）指令，手把手用 Vulhub Docker 與 Burp Suite 實測驗證 PoC、攻擊原理與修補方式。（發布 2024-05-02 / 更新 2026-08-01；標籤：security, 資訊安全, 看電影學資安, drama, 滲透測試, Person of Interest, Shellshock, 漏洞分析）
+- [開車順路經過就入侵你家 - CSI Cyber S02E01：WarDriving、旁路攻擊與 0day](https://blog.walter.com.tw/2024/05/02/CyberSec-in-movie-CSI-Cyber-S02E01/): 看電影學資安：解析 CSI Cyber S02E01 的 WarDriving 與 WEP 破解、智慧娃娃監聽漏洞、掃地機器人與遊戲機數位鑑識、手機感測器旁路攻擊（Side Channel Attack）與 0day 漏洞行情。（發布 2024-05-02 / 更新 2026-08-01；標籤：security, 資訊安全, 看電影學資安, drama, CSI Cyber, 數位鑑識, IoT 資安, Wi-Fi 安全, 旁路攻擊）
+- [IoT 世代，萬物皆可駭 - CSI Cyber S01E02：車載、門禁與暗網資安](https://blog.walter.com.tw/2024/05/01/CyberSec-in-movie-CSI-Cyber-S01E02/): 看電影學資安：從 CSI Cyber S01E02 雲霄飛車遭駭事件，深入解析 IoT 與車載 CAN Bus 安全、ProxMark3 RFID 門禁複製、樹莓派實體入侵與 Tor 暗網資料庫外洩。（發布 2024-05-01 / 更新 2026-08-01；標籤：security, 資訊安全, 看電影學資安, drama, CSI Cyber, IoT 資安, 暗網, 撞庫攻擊）
+- [能力越強責任越大 - CSI Cyber S01E01：嬰兒監視器入侵與數位鑑識](https://blog.walter.com.tw/2024/05/01/CyberSec-in-movie-CSI-Cyber-S01E01/): 看電影學資安：從美劇 CSI Cyber S01E01 嬰兒監視器（BabyCam）入侵案，學數位證據保存、法拉第袋隔離訊號、RAT 遠端木馬、SS7 定位與社群隱私防護。（發布 2024-05-01 / 更新 2026-08-01；標籤：security, 資訊安全, 看電影學資安, 社交工程, drama, CSI Cyber, 數位鑑識, IoT 資安）
+- [你的 WiFi 就是我的 WiFi - 馬蓋先 MacGyver S01E02：WEP、WPA2 與 WPS 破解](https://blog.walter.com.tw/2024/05/01/CyberSec-in-movie-Macgyver-S01E02/): 看電影學資安：從新版馬蓋先《新百戰天龍》MacGyver S01E02 入侵橋段解析無線網路攻擊手法，包含 WEP 弱點、WPA/WPA2 字典攻擊與 Aircrack-ng、WPS Pixie Dust、彩虹表誤區與 AP 防護建議。（發布 2024-05-01 / 更新 2026-08-01；標籤：security, 資訊安全, 看電影學資安, drama, Wi-Fi 安全, Macgyver, 滲透測試）
+- [馬蓋先 MacGyver S01E01：邏輯炸彈、硬碟鑑識與 Shodan 搜尋引擎](https://blog.walter.com.tw/2024/05/01/CyberSec-in-movie-Macgyver-S01E01/): 看電影學資安系列第一篇：從新版馬蓋先《新百戰天龍》MacGyver S01E01 解析邏輯炸彈、硬碟靜態逆向工程與鑑識備份觀念，認識連網設備搜尋引擎 Shodan、聲音複製與 Tor 匿名。（發布 2024-05-01 / 更新 2026-08-01；標籤：security, 資訊安全, 看電影學資安, drama, 數位鑑識, IoT 資安, Macgyver, Shodan）
+
+## 生活雜記（1 篇）
+
+- [自建 Hexo 部落格開張：告別 Medium 搬家紀錄](https://blog.walter.com.tw/2024/04/29/first/): 告別 Medium 的登入牆與付費牆，改用 Hexo 搭配 Butterfly 主題自建部落格並部署到 GitHub Pages，記錄開站緣由與建站安裝參考資源。（發布 2024-04-29 / 更新 2026-08-01；標籤：閒聊, 心情, Hexo）
+
+## Citation & Usage
+
+- 引用本站內容時請附上原文標題、作者（Walter）與對應 Canonical URL。
+- 本站文章除另有註明外，採 CC BY-NC-SA 4.0 授權。
