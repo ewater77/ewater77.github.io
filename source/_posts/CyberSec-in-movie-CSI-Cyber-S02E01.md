@@ -1,5 +1,5 @@
 ---
-title: 開車順路經過就入侵你家 - CSI Cyber S02E01
+title: "開車順路經過就入侵你家 - CSI Cyber S02E01：WarDriving、旁路攻擊與 0day"
 date: 2024-05-02 00:14:49
 updated: 2026-08-01 14:45:00
 tags: 
@@ -8,17 +8,22 @@ tags:
     - 看電影學資安
     - drama
     - CSI Cyber
-description: "看電影學資安：CSI Cyber 第二季第一集的 WarDriving 攻擊，智慧娃娃被入侵監聽、掃地機器人與遊戲機成為數位鑑識關鍵，手機洩漏的資訊超乎你的想像。"
+    - 數位鑑識
+    - IoT 資安
+    - Wi-Fi 安全
+    - 旁路攻擊
+description: "看電影學資安：解析 CSI Cyber S02E01 的 WarDriving 與 WEP 破解、智慧娃娃監聽漏洞、掃地機器人與遊戲機數位鑑識、手機感測器旁路攻擊（Side Channel Attack）與 0day 漏洞行情。"
 categories:
     - 看電影學資安
 series: 看電影學資安
 noticeOutdate: false
 cover: /images/CyberSec-in-movie-CSI-Cyber-S02E01/13.webp
+og_image: /images/og/csi-cyber-s02e01.jpg
 ---
 
 ## 前言：失竊案揭開的WarDriving疑雲
 
-Hi 各位朋友有安全躲過這次WannaCry勒索病毒嗎，記得趕緊把該補的Patch補一補吧，以免被打的嫑嫑的～下一波[Shadow Brokers](http://thehackernews.com/2017/05/shodow-brokers-wannacry-hacking.html)攻擊可能就快來拉～
+Hi 各位朋友有安全躲過這次WannaCry勒索病毒嗎，記得趕緊把該補的Patch補一補吧，以免被打的嫑嫑的～下一波[Shadow Brokers](https://thehackernews.com/2017/05/shodow-brokers-wannacry-hacking.html)攻擊可能就快來拉～
 
 此集故事起源為某家庭的管家報失竊案，而且主人也聯絡不到，FBI發覺案情並不單純
 
@@ -73,7 +78,7 @@ FBI從手機恢復的訊息得知受害者已接女兒到身邊
 
 ### 基地台訊號的行蹤追蹤
 
-追蹤竊賊也是依靠手機訊號與基地台接觸時間點，推論路過棄屍地點的最短路徑以及可能的時間點，依照這些資訊找出可能的手機號碼，因此可見手機真的是洩露非常多的資訊，想跑路時千萬別把手機帶在身上，轉賣手機的時候也千萬記得要將手機重設以清除個人資訊(當然最好是不要賣掉)，另外有個老弱點[SS7](http://www.ithome.com.tw/news/113893)也是關於手機的，我們就下次有機會再來討論囉～
+追蹤竊賊也是依靠手機訊號與基地台接觸時間點，推論路過棄屍地點的最短路徑以及可能的時間點，依照這些資訊找出可能的手機號碼，因此可見手機真的是洩露非常多的資訊，想跑路時千萬別把手機帶在身上，轉賣手機的時候也千萬記得要將手機重設以清除個人資訊(當然最好是不要賣掉)，另外有個老弱點[SS7](https://www.ithome.com.tw/news/113893)也是關於手機的，我們就下次有機會再來討論囉～
 
 ![地圖上比對基地台訊號與嫌犯移動路線](/images/CyberSec-in-movie-CSI-Cyber-S02E01/11.webp)
 
@@ -81,7 +86,7 @@ FBI從基地台訊號與路線推測出可能的手機號碼
 
 ## 不可思議的Side Channel Attack
 
-前面提到手機洩漏的資訊很多，最後追蹤到幕後的駭客則是依靠G-Sensor與陀螺儀的紀錄的[Side Channel Attack](https://zh.wikipedia.org/wiki/%E6%97%81%E8%B7%AF%E6%94%BB%E5%87%BB) 來計算竊賊在使用電腦的時候，手機放在旁邊接收到鍵盤輸入時的震動來判斷可能輸入的電腦鍵盤按鍵，雖然聽起來太過科幻，但實際上已有許多[類似研究](https://www.inside.com.tw/2017/04/14/side-channel-attack-technique-steals-pins-by-analyzing-smart-device-sensor-readings)與[新聞](https://technews.tw/2017/05/03/are-your-sensors-spying-on-you/)指出是可行的，甚至你的電腦不連網路都可以從[磁場變化](http://www.techbang.com/posts/41833-israel-australian-university-study-100-yuan-materials-can-telekinesis-to-steal-phone-confidential-data)、[硬碟燈](http://cyber.bgu.ac.il/advanced-cyber/system/files/LED-it-GO_0.pdf)與[風扇噪音](http://www.freebuf.com/news/107733.html)都可以竊取敏感資訊，所以如果真的要注重資安，實體安全是需要先考慮的問題
+前面提到手機洩漏的資訊很多，最後追蹤到幕後的駭客則是依靠G-Sensor與陀螺儀的紀錄的[Side Channel Attack](https://zh.wikipedia.org/wiki/%E6%97%81%E8%B7%AF%E6%94%BB%E5%87%BB) 來計算竊賊在使用電腦的時候，手機放在旁邊接收到鍵盤輸入時的震動來判斷可能輸入的電腦鍵盤按鍵，雖然聽起來太過科幻，但實際上已有許多[INSIDE 旁路攻擊研究報導](https://www.inside.com.tw/2017/04/14/side-channel-attack-technique-steals-pins-by-analyzing-smart-device-sensor-readings)與[TechNews 感測器旁路攻擊新聞](https://technews.tw/2017/05/03/are-your-sensors-spying-on-you/)指出是可行的，甚至你的電腦不連網路都可以從[磁場變化](http://www.techbang.com/posts/41833-israel-australian-university-study-100-yuan-materials-can-telekinesis-to-steal-phone-confidential-data)、[硬碟燈](http://cyber.bgu.ac.il/advanced-cyber/system/files/LED-it-GO_0.pdf)與[風扇噪音](http://www.freebuf.com/news/107733.html)都可以竊取敏感資訊，所以如果真的要注重資安，實體安全是需要先考慮的問題
 
 ![手機放在鍵盤旁感測打字震動的畫面](/images/CyberSec-in-movie-CSI-Cyber-S02E01/12.webp)
 
@@ -97,7 +102,7 @@ Side Channel Attack根本是特異功能等級的攻擊了，摸你的頭就知�
 
 ## WarDriving與脆弱的無線加密
 
-此集的CSI Cyber的關鍵字是[Wardriving](https://zh.wikipedia.org/wiki/%E6%88%98%E4%BA%89%E9%A9%BE%E9%A9%B6)，簡單來說就是藉由到處逛逛收集各種數位資訊，而資訊可能包含了無線AP資訊、Zigbee資訊、地理位置等，在此集的場景中，駭客有可能已經先經過WarDriving收集資訊，接著駭客是將車子開到受害者的家附近，攻擊受害者的AP，而該AP使用了[WEP(Wired Equivalent Privacy)](https://zh.wikipedia.org/wiki/%E6%9C%89%E7%B7%9A%E7%AD%89%E6%95%88%E5%8A%A0%E5%AF%86)，於之前[看電影學資安 — 你的WiFi就是我的WiFi](https://blog.walter.com.tw/2024/05/01/CyberSec-in-movie-Macgyver-S01E02/)中就說明了使用WEP已經是非常危險的，對駭客來說破解密碼已經是輕而易舉，雖然已經提過還是要再提醒各位一定要使用WPA/WPA2，停止使用WPS，並且使用複雜的密碼，千萬別再使用電話號碼或統編了!
+此集的CSI Cyber的關鍵字是[Wardriving](https://zh.wikipedia.org/wiki/%E6%88%98%E4%BA%89%E9%A9%BE%E9%A9%B6)，簡單來說就是藉由到處逛逛收集各種數位資訊，而資訊可能包含了無線AP資訊、Zigbee資訊、地理位置等，在此集的場景中，駭客有可能已經先經過WarDriving收集資訊，接著駭客是將車子開到受害者的家附近，攻擊受害者的AP，而該AP使用了[WEP(Wired Equivalent Privacy)](https://zh.wikipedia.org/wiki/%E6%9C%89%E7%B7%9A%E7%AD%89%E6%95%88%E5%8A%A0%E5%AF%86)，於之前[看電影學資安 — 你的WiFi就是我的WiFi](/2024/05/01/CyberSec-in-movie-Macgyver-S01E02/)中就說明了使用WEP已經是非常危險的，對駭客來說破解密碼已經是輕而易舉，雖然已經提過還是要再提醒各位一定要使用WPA/WPA2，停止使用WPS，並且使用複雜的密碼，千萬別再使用電話號碼或統編了!
 
 ![駭客破解WEP加密無線網路的畫面](/images/CyberSec-in-movie-CSI-Cyber-S02E01/15.webp)
 
@@ -105,7 +110,7 @@ Side Channel Attack根本是特異功能等級的攻擊了，摸你的頭就知�
 
 ## 0day (zero day)的可怕與價值
 
-[0day](https://zh.wikipedia.org/wiki/%E9%9B%B6%E6%97%A5%E6%94%BB%E5%87%BB)意指尚未釋出修補程式的漏洞，因此在尚未釋出修補程式前最有效的防禦的方法只有關閉服務，更何況很多0day是尚未被公布的，因此非常的危險。在劇中提到此攻擊者利用了兩個0day，每個至少價值20萬美元，也就是大約新台幣六百萬呀呀呀呀呀～ 一個弱點竟然價值六百萬，對於弱點價值不熟悉的朋友可能會覺得這是天價，但是實際上都有[Zerodium](https://zerodium.com/program.html)這樣的公司在公開收購有價值的漏洞，最高價值150萬美元! 也就是大約4,500萬新台幣呀，如果到之前所提到的[暗網](https://www.isda.org.tw/index.php/2017/03/27/csi-cyber-s01e02/)進行交易價格自然更高，企業千萬不要小看自己公司產品的漏洞價值呀。另外企業主動提供的漏洞獎勵計劃也可以從該公司的官網或者類似[HackerOne](https://hackerone.com/directory?query=type%3Ahackerone&sort=published_at%3Adescending&page=1)這樣的網站得知目前漏洞的行情唷，有能力的白帽就趕快到這邊註冊帳號試試自己的身手吧。
+[0day](https://zh.wikipedia.org/wiki/%E9%9B%B6%E6%97%A5%E6%94%BB%E5%87%BB)意指尚未釋出修補程式的漏洞，因此在尚未釋出修補程式前最有效的防禦的方法只有關閉服務，更何況很多0day是尚未被公布的，因此非常的危險。在劇中提到此攻擊者利用了兩個0day，每個至少價值20萬美元，也就是大約新台幣六百萬呀呀呀呀呀～ 一個弱點竟然價值六百萬，對於弱點價值不熟悉的朋友可能會覺得這是天價，但是實際上都有[Zerodium](https://zerodium.com/program.html)這樣的公司在公開收購有價值的漏洞，最高價值150萬美元! 也就是大約4,500萬新台幣呀，如果到之前所提到的[暗網](/2024/05/01/CyberSec-in-movie-CSI-Cyber-S01E02/)進行交易價格自然更高，企業千萬不要小看自己公司產品的漏洞價值呀。另外企業主動提供的漏洞獎勵計劃也可以從該公司的官網或者類似[HackerOne](https://hackerone.com/directory?query=type%3Ahackerone&sort=published_at%3Adescending&page=1)這樣的網站得知目前漏洞的行情唷，有能力的白帽就趕快到這邊註冊帳號試試自己的身手吧。
 
 ![FBI探員討論駭客使用的0day漏洞](/images/CyberSec-in-movie-CSI-Cyber-S02E01/16.webp)
 ![劇中提及每個0day漏洞價值逾20萬美元](/images/CyberSec-in-movie-CSI-Cyber-S02E01/17.webp)

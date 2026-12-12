@@ -1,16 +1,19 @@
 ---
-title: 防詐騙入門：社交工程與假網站辨識
+title: "防詐騙入門：社交工程、釣魚網址與假網站辨識"
 date: 2024-09-07
 updated: 2026-08-01 14:45:00
 tags: 
     - 資訊安全
     - security
-    - Social Engineer
+    - 社交工程
+    - Social Engineering
     - 防詐騙
-description: "防詐騙實用手冊：解析詐騙集團的社交工程話術，教你看懂網址結構、辨別假網站與釣魚連結，5 分鐘提升防詐能力，別再當詐騙集團的薯條。"
+    - 釣魚網站
+description: "資安工程師寫給一般人的防詐騙實用手冊：拆解社交工程話術與 4 大網域騙術（相似網域、子網域欺騙、同形字攻擊），教你看懂網址結構、檢查 SSL 與辨識釣魚假網站。"
 categories:
     - 資訊安全
 cover: /images/Anti-Social-Engineer/social_engineer.png
+og_image: /images/og/anti-social-engineer.jpg
 ---
 
 ![社交工程示意圖](/images/Anti-Social-Engineer/social_engineer.png)
@@ -36,7 +39,7 @@ cover: /images/Anti-Social-Engineer/social_engineer.png
 ### 詐騙為什麼越來越猖狂？
 
 1. **AI 合成技術**：現在連你阿嬤的聲音都能模擬，比 Siri 還逼真
-2. **個資比菜單還詳細**：你的資料在暗網流傳，比早餐店菜單還完整
+2. **個資比菜單還詳細**：你的資料在[暗網](/2024/05/01/CyberSec-in-movie-CSI-Cyber-S01E02/)流傳，比早餐店菜單還完整
 3. **人性弱點**：我們都想要快速致富、怕錯失機會、怕被罵
 
 ## 心態篇：被騙不是笨，而是人性
@@ -70,7 +73,7 @@ https://www.walter.com.tw/images/data-lock-encryption-security.jpg
 - **路徑**：`images`
 - **檔案名稱**：`data-lock-encryption-security.jpg`
 
-![網址結構示意圖](/images/Anti-Social-Engineer/url.png)
+![防詐騙教學：完整 URL 網址結構與網域組成解析示意圖](/images/Anti-Social-Engineer/url.png)
 
 ### 網域是詐騙集團最愛的陷阱
 
@@ -148,7 +151,7 @@ www.walter.com.tw
 
 ### 小技巧：瀏覽器會隱藏 www
 
-![去除www的顯示](/images/Anti-Social-Engineer/urlwithouwww.png)
+![瀏覽器網址列自動隱藏 www 前綴的正常顯示範例](/images/Anti-Social-Engineer/urlwithouwww.png)
 
 有些瀏覽器會自動隱藏 `www` 前綴，這是正常的。
 
@@ -198,7 +201,7 @@ www.walter.com.tw
 2. 雙重驗證：啟用 2FA，即使密碼外洩也能保護帳戶
 3. 定期檢查：定期檢查帳戶異常活動
 4. 更新習慣：保持軟體和作業系統最新版本
-5. 使用密碼管理器：生成並儲存強密碼，避免重複使用
+5. 使用密碼管理器：生成並儲存強密碼，[避免重複使用](/2025/08/23/Im-proud-that-I-store-my-password-in-plaintext/)
 6. 設定 Google 暗網通知：當你的帳號出現在暗網時，Google 會通知你
 
 ## 實戰練習：辨別真假網站
@@ -221,10 +224,10 @@ www.walter.com.tw
 
 ## 實用工具推薦
 
-1. **趨勢科技防詐達人**：LINE 官方帳號，可以檢查網址和訊息 <https://www.trendmicro.com/zh_tw/forHome/products/tmc.html>
-2. **165 全民防騙網**：<https://165.npa.gov.tw/>
-3. **詐騙撲滅計畫**：<https://fraudbuster.digiat.org.tw/anti-fraud/index?listType=N>
-4. **Google 監控暗網中的資料侵害事件**：讓 Google 幫你監看帳號密碼是否被外洩在暗網 <https://myactivity.google.com/dark-web-report/dashboard>
-5. **whoscall**：來電辨識 APP，可以查詢來電是否為詐騙電話 <https://whoscall.com/zh-hant>
+1. **[趨勢科技防詐達人](https://www.trendmicro.com/zh_tw/forHome/products/tmc.html)**：LINE 官方帳號，可以檢查網址和訊息
+2. **[165 全民防騙網](https://165.npa.gov.tw/)**：內政部警政署官方反詐騙查詢與通報平台
+3. **[詐騙撲滅計畫](https://fraudbuster.digiat.org.tw/anti-fraud/index?listType=N)**：查詢與回報可疑詐騙資訊
+4. **[Google 暗網報告（監控資料侵害事件）](https://myactivity.google.com/dark-web-report/dashboard)**：讓 Google 幫你監看帳號密碼是否被外洩在暗網
+5. **[Whoscall](https://whoscall.com/zh-hant)**：來電辨識 APP，可以查詢來電是否為詐騙電話
 
 如果這篇文章有幫到你，記得分享給親朋好友，一起對抗詐騙集團！

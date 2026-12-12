@@ -1,19 +1,24 @@
 ---
-title: IoT世代，萬物皆可駭 - CSI Cyber S01E02
+title: "IoT 世代，萬物皆可駭 - CSI Cyber S01E02：車載、門禁與暗網資安"
 date: 2024-05-01 23:03:18
 updated: 2026-08-01 14:45:00
+co_author: "Eric"
 tags: 
     - security
     - 資訊安全
     - 看電影學資安
     - drama
     - CSI Cyber
-description: "看電影學資安：CSI Cyber 第一季第二集駭客攻擊雲霄飛車釀成死傷，從劇情看 IoT 時代的資安威脅，連汽車警報器都能被入侵的真實案例。"
+    - IoT 資安
+    - 暗網
+    - 撞庫攻擊
+description: "看電影學資安：從 CSI Cyber S01E02 雲霄飛車遭駭事件，深入解析 IoT 與車載 CAN Bus 安全、ProxMark3 RFID 門禁複製、樹莓派實體入侵與 Tor 暗網資料庫外洩。"
 categories:
     - 看電影學資安
 series: 看電影學資安
 noticeOutdate: false
 cover: /images/CyberSec-in-movie-CSI-Cyber-S01E02/8.webp
+og_image: /images/og/csi-cyber-s01e02.jpg
 ---
 
 [撰文 Walter/Eric]
@@ -62,7 +67,7 @@ Ryan為了警告前黑帽的Nelson，攻擊了他車子的警報器，而且只�
 
 另一方面此Wi-Fi的密碼因為太簡單也太短，可在四天內使用4個GPU的電腦破解
 
-於是有了Wi-Fi名稱與密碼，攻擊者可以對車子的設定進行任意修改，例如關閉警報器。可參考[原文](https://www.pentestpartners.com/blog/hacking-the-mitsubishi-outlander-phev-hybrid-suv/)
+於是有了Wi-Fi名稱與密碼，攻擊者可以對車子的設定進行任意修改，例如關閉警報器。可參考 [Pen Test Partners 三菱 Outlander PHEV 破解原文](https://www.pentestpartners.com/blog/hacking-the-mitsubishi-outlander-phev-hybrid-suv/)
 
 ![Ryan 入侵 Nelson 汽車警報器示警的劇照](/images/CyberSec-in-movie-CSI-Cyber-S01E02/5.webp)
 ![以手機 App 遠端控制汽車功能的畫面](/images/CyberSec-in-movie-CSI-Cyber-S01E02/6.webp)
@@ -118,7 +123,7 @@ PM3可以很輕鬆的竊聽資訊，以及輕易的偽造卡號，根本是請�
 ![RFID 攻擊工具 ProxMark3 的實體外觀](/images/CyberSec-in-movie-CSI-Cyber-S01E02/9.webp)
 ![以 ProxMark3 讀取並複製門禁卡片的操作](/images/CyberSec-in-movie-CSI-Cyber-S01E02/10.webp)
 
-本協會的烏魚子大大利用PM3做了一個簡短但有趣的複製卡片實作影片，有興趣的可以點[Youtube連結參考](https://www.youtube.com/watch?v=7hTYBUFCPuw)
+本協會的烏魚子大大利用PM3做了一個簡短但有趣的複製卡片實作影片，有興趣的可以點 [ProxMark3 複製門禁卡實作影片（YouTube）](https://www.youtube.com/watch?v=7hTYBUFCPuw)
 
 ## 便宜好用的單板電腦
 
@@ -201,7 +206,7 @@ FBI藉由藍芽的配對才找到攻擊者的大約位置
 
 可是礙於社會風俗與法律問題難以找到同好
 
-剛好有[暗網(deep web)](https://zh.wikipedia.org/wiki/%E6%9A%97%E7%BD%91)這種隱匿的網站的存在讓這些人可以找到同好
+剛好有[暗網（Dark Web）](https://zh.wikipedia.org/wiki/%E6%9A%97%E7%BD%91)這種隱匿的網站的存在讓這些人可以找到同好
 
 暗網的網址通常都是以類似 hancl5om3vva1t3r.onion 這樣以onion結尾所構成
 
@@ -240,7 +245,7 @@ Tor匿名的原理就如同下圖，串連幾台Tor node(跳板)再連接到目�
 
 如果有心人士取得這些資料就可能可以拿來登入你Yahoo!的帳號
 
-或者是拿來嘗試看看你別的網站是否使用相同的密碼(中國又稱撞庫)
+或者是拿來嘗試看看你別的網站是否[使用相同的密碼](/2025/08/23/Im-proud-that-I-store-my-password-in-plaintext/)（俗稱撞庫）
 
 所以大家要好好養成不同網站不同密碼的好習慣唷～
 
@@ -254,7 +259,7 @@ Tor匿名的原理就如同下圖，串連幾台Tor node(跳板)再連接到目�
 
 整個案子結束之後Nelson邀請Krumitz一起去看電影
 
-但是為了讓上司(如果是一般的測透測試對象則是客戶)了解結果都需要於案子結束之後撰寫報告
+但是為了讓上司(如果是一般的滲透測試對象則是客戶)了解結果都需要於案子結束之後撰寫報告
 
 可是報告的撰寫往往繁文縟節：遣詞用字、縮排、字體、大小甚至使用Enter還是Shift + Enter都是需要注意
 
@@ -282,7 +287,7 @@ Tor匿名的原理就如同下圖，串連幾台Tor node(跳板)再連接到目�
 
 但是便利的裝置往往都帶來相對應的風險，只要安全性不足都有可能被駭客利用
 
-因此廠商在設計這些IoT裝置(WebCam也算是IoT設備唷)的時候也要記得把資訊安全設為重要因素之一
+因此廠商在設計這些IoT裝置([WebCam](/2024/05/01/CyberSec-in-movie-CSI-Cyber-S01E01/)也算是IoT設備唷)的時候也要記得把資訊安全設為重要因素之一
 
 別為了急著讓產品上市或降低成本就忽略了安全
 
@@ -296,4 +301,4 @@ Tor匿名的原理就如同下圖，串連幾台Tor node(跳板)再連接到目�
 
 對資訊安全有興趣的朋友，歡迎至我們Facebook官方粉絲頁按讚並且分享喔！
 
-有任何最新的活動訊息，我們都將第一時間張貼於[Facebook官方粉絲頁](https://www.facebook.com/ISDA.tw/)及[ISDA官方網站](http://www.isda.org.tw/)
+有任何最新的活動訊息，我們都將第一時間張貼於[Facebook官方粉絲頁](https://www.facebook.com/ISDA.tw/)及[ISDA官方網站](https://www.isda.org.tw/)

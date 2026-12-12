@@ -1,5 +1,5 @@
 ---
-title: 我的密碼沒加密
+title: "我的密碼沒加密：明文密碼風險、撞庫攻擊與雜湊判斷指南"
 date: 2025-08-23 04:18:29
 updated: 2026-08-01 10:08:09
 tags: 
@@ -8,13 +8,15 @@ tags:
     - 密碼安全
     - 加密
     - 明文密碼
-description: "2025 年了還有網站明文儲存密碼！說明明文密碼的危險、撞庫攻擊的風險，教你用忘記密碼功能簡單判斷網站是否正確使用雜湊保護你的密碼。"
+    - 撞庫攻擊
+description: "網站明文儲存密碼有多危險？帶你認識明文密碼與雜湊（bcrypt、SHA-256）的差別、撞庫攻擊風險，並教你用「忘記密碼」3 招快速檢測網站是否妥善保護你的密碼。"
 categories:
     - 資訊安全
 cover: /images/Im-proud-that-I-store-my-password-in-plaintext/plainpass.png
+og_image: /images/og/plainpass.jpg
 ---
 
-![我的密碼沒穿衣服](/images/Im-proud-that-I-store-my-password-in-plaintext/plainpass.png)
+![我的密碼沒加密：明文儲存密碼風險示意圖](/images/Im-proud-that-I-store-my-password-in-plaintext/plainpass.png)
 
 ## 為什麼要重新開啟這個話題
 
@@ -28,7 +30,7 @@ cover: /images/Im-proud-that-I-store-my-password-in-plaintext/plainpass.png
 
 如果網站以明文方式儲存密碼，就像是把你家鑰匙掛在門外一樣，當管理員或者攻擊者取得時會帶來嚴重問題：
 
-首先，攻擊者可以例如利用 SQL injection 之類的漏洞直接看到你的密碼，更可怕的是，很多人習慣在不同網站使用相同密碼。假設你在某個小型購物網站使用 `WalterPa55w0rd!` 這組看似安全的密碼（有大小寫、數字、符號，超過12碼），但你的網銀也使用同一組密碼，那麼一旦小網站被攻破，攻擊者就能用這組密碼嘗試登入你的銀行帳戶。這種攻擊手法稱為[密碼填充攻擊](https://www.cloudflare.com/zh-tw/learning/bots/what-is-credential-stuffing/)，或者俗稱「撞庫攻擊」。
+首先，攻擊者可以例如利用 SQL injection 之類的漏洞直接看到你的密碼，更可怕的是，很多人習慣[在不同網站使用相同密碼](/2024/05/02/CyberSec-in-movie-The-Big-Bang-Theory-S02E09-S09E09/)。假設你在某個小型購物網站使用 `WalterPa55w0rd!` 這組看似安全的密碼（有大小寫、數字、符號，超過12碼），但你的網銀也使用同一組密碼，那麼一旦小網站被攻破，攻擊者就能用這組密碼嘗試登入你的銀行帳戶。這種攻擊手法稱為[密碼填充攻擊](https://www.cloudflare.com/zh-tw/learning/bots/what-is-credential-stuffing/)，或者俗稱「撞庫攻擊」。
 
 ### 明文密碼與加密密碼的差別
 

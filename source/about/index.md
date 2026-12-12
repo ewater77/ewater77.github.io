@@ -3,7 +3,8 @@ title: 關於我
 date: 2026-08-01
 type: about
 comments: false
-description: "Walter，資安工程師、OSCP 持有者，現任職於綠界科技。寫看電影學資安、防詐騙與密碼安全等主題，希望讓資安變得有趣好懂。"
+description: "Walter，綠界科技資訊安全部經理、OSCP 證照持有者、ISDA 資訊安全發展協會成員。撰寫 AI 資安、Prompt Injection、滲透測試、防詐騙、密碼安全與看電影學資安系列文章。"
+og_image: /images/og/site-avatar.jpg
 ---
 
 ## 嗨，我是 Walter 👋
@@ -14,9 +15,9 @@ description: "Walter，資安工程師、OSCP 持有者，現任職於綠界科�
 
 ## 這個部落格在寫什麼
 
-- **看電影學資安**：從影劇中挖出資安知識點，順便吐槽編劇
-- **資訊安全**：防詐騙、密碼安全等主題
-- **生活雜記**：偶爾的閒聊與心情
+- **[看電影學資安](/categories/看電影學資安/)**：從影劇中挖出資安知識點，順便吐槽編劇
+- **[資訊安全](/categories/資訊安全/)**：[AI 資安](/2026/11/27/ai-black-magic-prompt-injection/)、[防詐騙](/2024/09/07/Anti-Social-Engineer/)、[密碼安全](/2025/08/23/Im-proud-that-I-store-my-password-in-plaintext/)等主題
+- **[生活雜記](/categories/生活雜記/)**：偶爾的閒聊與心情
 
 我相信資安不該是艱澀的黑話，希望用有趣的方式讓更多人建立資安意識——畢竟詐騙集團都這麼努力了，我們也不能輸。
 

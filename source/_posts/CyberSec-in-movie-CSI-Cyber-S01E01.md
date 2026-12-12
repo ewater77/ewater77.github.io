@@ -1,19 +1,24 @@
 ---
-title: 能力越強責任越大 - CSI Cyber S01E01
+title: "能力越強責任越大 - CSI Cyber S01E01：嬰兒監視器入侵與數位鑑識"
 date: 2024-05-01 22:33:56
 updated: 2026-08-01 14:45:00
+co_author: "Eric"
 tags: 
     - security
     - 資訊安全
     - 看電影學資安
     - drama
     - CSI Cyber
-description: "看電影學資安：從 CSI Cyber 第一季第一集的嬰兒監視器入侵案，學習數位證據保存、法拉第袋的用途，以及為什麼最了解黑帽駭客的就是黑帽駭客。"
+    - 數位鑑識
+    - IoT 資安
+    - 社交工程
+description: "看電影學資安：從美劇 CSI Cyber S01E01 嬰兒監視器（BabyCam）入侵案，學數位證據保存、法拉第袋隔離訊號、RAT 遠端木馬、SS7 定位與社群隱私防護。"
 categories:
     - 看電影學資安
 series: 看電影學資安
 noticeOutdate: false
 cover: /images/CyberSec-in-movie-CSI-Cyber-S01E01/2.webp
+og_image: /images/og/csi-cyber-s01e01.jpg
 ---
 
 [撰文 Walter/ Eric]
@@ -76,7 +81,7 @@ WebCam大部分皆有錄影功能，因此廠商都會設計有外接的儲存�
 
 ![劇中駭客檢視原始碼找出安全漏洞的畫面](/images/CyberSec-in-movie-CSI-Cyber-S01E01/9.webp)
 
-原始碼會解釋一切，功力高強的駭客從[原始碼檢測(白箱)](http://ithelp.ithome.com.tw/articles/10000009)就可以找出大部分的漏洞，建議有能力的企業們導入[SSDLC](http://itcproject1.npust.edu.tw/ISMS/Lecture/%E8%B3%87%E5%AE%89%E6%8A%80%E8%A1%93/%E5%AE%89%E5%85%A8%E7%9A%84%E7%B3%BB%E7%B5%B1%E7%99%BC%E5%B1%95%E7%94%9F%E5%91%BD%E9%80%B1%E6%9C%9FSSDLC%E4%BB%8B%E7%B4%B9%28%E7%AA%84%E9%A0%BB%29.pdf)，從一開始分析、設計、撰寫到測試發布等每一步都謹慎小心的對待你的原始碼與系統，也建議企業除了努力提高獲利以外也要將安全視為優先考量，別為了降低成本或急著推出產品就將漏洞視而不見
+原始碼會解釋一切，功力高強的駭客從[原始碼檢測(白箱)](https://ithelp.ithome.com.tw/articles/10000009)就可以找出大部分的漏洞，建議有能力的企業們導入[SSDLC](http://itcproject1.npust.edu.tw/ISMS/Lecture/%E8%B3%87%E5%AE%89%E6%8A%80%E8%A1%93/%E5%AE%89%E5%85%A8%E7%9A%84%E7%B3%BB%E7%B5%B1%E7%99%BC%E5%B1%95%E7%94%9F%E5%91%BD%E9%80%B1%E6%9C%9FSSDLC%E4%BB%8B%E7%B4%B9%28%E7%AA%84%E9%A0%BB%29.pdf)，從一開始分析、設計、撰寫到測試發布等每一步都謹慎小心的對待你的原始碼與系統，也建議企業除了努力提高獲利以外也要將安全視為優先考量，別為了降低成本或急著推出產品就將漏洞視而不見
 
 
 ![劇中角色談論程式漏洞責任歸屬的對話畫面](/images/CyberSec-in-movie-CSI-Cyber-S01E01/10.webp)
@@ -104,7 +109,7 @@ FBI使用[軟體檢測](http://blog.twman.org/2014/07/Malware-Analysis.html)設�
 
 1.不要過度暴露自己行蹤 — 因為攻擊者可能利用你出國不在家偷竊，或者於照片中透露你家的地址也容易讓心懷不軌的人有機可趁
 
-2.不要過度暴露自己的個人資料 — 有些人喜歡把所有的資訊列出，攻擊者就容易對你進行社交工程攻擊，或者是從你的資訊猜測你可能使用的密碼，最近更有[新聞](http://www.ettoday.net/news/20151011/577714.htm)指出自拍登機證可以讓駭客收集你的資訊，不僅能看到旅客的姓名、在航空公司的會員編號都能一目瞭然，還包括班機號碼、出發地、目的地以及預計搭乘的航班，甚至存在航空公司的個資都能進行竄改
+2.不要過度暴露自己的個人資料 — 有些人喜歡把所有的資訊列出，攻擊者就容易對你進行[社交工程攻擊](/2024/09/07/Anti-Social-Engineer/)，或者是[從你的資訊猜測你可能使用的密碼](/2024/05/02/CyberSec-in-movie-The-Big-Bang-Theory-S02E09-S09E09/)，最近更有[ETtoday 登機證個資外洩新聞](https://www.ettoday.net/news/20151011/577714.htm)指出自拍登機證可以讓駭客收集你的資訊，不僅能看到旅客的姓名、在航空公司的會員編號都能一目瞭然，還包括班機號碼、出發地、目的地以及預計搭乘的航班，甚至存在航空公司的個資都能進行竄改
 
 ![FBI 從社群網站蒐集嫌犯帳號與車牌線索](/images/CyberSec-in-movie-CSI-Cyber-S01E01/15.webp)
 

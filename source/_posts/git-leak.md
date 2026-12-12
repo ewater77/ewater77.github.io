@@ -3,17 +3,18 @@ title: ".git 目錄外洩自我檢測、修補與通報指南"
 date: 2026-07-27
 updated: 2026-07-31 13:29:46
 author: "Walter"
-tags: ["資訊安全", "git", "原始碼外洩", "滲透測試", "弱點掃描"]
-description: "自架網站廠商必讀：避免原始碼及其他機敏資料外洩，簡易自我檢測網站是否把 .git 目錄與金流金鑰一起公開，並提供判讀、金鑰更換、通報綠界科技做法。"
+tags: ["資訊安全", "security", "git", "原始碼外洩", "滲透測試", "弱點掃描"]
+description: "自架網站廠商必讀：30 秒自我檢測網站是否將 .git 目錄與綠界金流金鑰（HashKey/HashIV）公開外洩，完整提供外洩判讀、CI/CD 根治修補、金鑰輪替與通報 SOP。"
 slug: git-directory-exposure-self-check
 categories:
     - 資訊安全
 cover: /images/git-leak/2026-07-Cover-ChatGPT.png
+og_image: /images/og/git-leak.jpg
 ---
 
 ![.git 目錄外洩自我檢測與修補](/images/git-leak/2026-07-Cover-ChatGPT.png)
 
-<font color="red">注意：僅限用於測試自己的網站，勿測試非屬於自己或非經過授權的網站或主機，以免觸犯刑法妨害電腦使用罪。</font>
+<span style="color: #e74c3c; font-weight: 600;">注意：僅限用於測試自己的網站，勿測試非屬於自己或非經過授權的網站或主機，以免觸犯刑法妨害電腦使用罪。</span>
 
 > 快速自我檢測
 >
@@ -58,7 +59,7 @@ Git 能做到這些，靠的是它在專案資料夾裡自動建立的隱藏資�
 
 很多人以為伺服器要開目錄列表(Directory Listing)攻擊者才有辦法拿到東西，但其實攻擊者根本不需要看到清單，攻擊者從 `/.git/HEAD` 開始，慢慢找就有機會把整個原始碼還原出來。
 
-![git外洩原理](/images/git-leak/01-git-leak-how-it-happens.png)
+![.git 目錄外洩還原原始碼與歷史 commit 攻擊原理流程圖](/images/git-leak/01-git-leak-how-it-happens.png)
 
 只要 .git 可以被 HTTP 存取，開源的自動化工具幾分鐘就能把整份原始碼和歷史重建出來 / 圖片來源：自行整理
 
@@ -74,7 +75,7 @@ Git 能做到這些，靠的是它在專案資料夾裡自動建立的隱藏資�
 - 從你的原始碼找到更多漏洞
 - 取得你主機的最高權限。
 
-![DotGit](/images/git-leak/06-DotGit.png)
+![DotGit 瀏覽器擴充功能偵測並打包外洩 .git 原始碼的操作畫面](/images/git-leak/06-DotGit.png)
 
 攻擊者使用工具後可以輕鬆點兩下就打包你的網站原始碼 / 圖片來源：[DotGit](https://github.com/davtur19/DotGit)
 
@@ -110,7 +111,7 @@ Git 能做到這些，靠的是它在專案資料夾裡自動建立的隱藏資�
 打開瀏覽器存取 https://你的網域/.git/HEAD
 ```
 
-![.git/HEAD](/images/git-leak/04-gitHEAD.png)
+![瀏覽器存取 /.git/HEAD 顯示 ref: refs/heads/main 的外洩判讀畫面](/images/git-leak/04-gitHEAD.png)
 
 外洩常見的內容：ref: refs/heads/main 或 master  / 圖片來源：自行整理
 
@@ -119,7 +120,7 @@ Git 能做到這些，靠的是它在專案資料夾裡自動建立的隱藏資�
 打開瀏覽器存取 https://你的網域/.git/config
 ```
 
-![.git/config](/images/git-leak/05-gitconfig.png)
+![瀏覽器存取 /.git/config 暴露遠端儲存庫與分支資訊的外洩判讀畫面](/images/git-leak/05-gitconfig.png)
 
 外洩時會看到 [core]、[remote "origin"]、[branch "master"]、url = ... 這類資訊 / 圖片來源：自行整理
 
@@ -191,9 +192,9 @@ A：不行。未經授權掃描可能違法，請改為通報對方。
 
 ## 可以用哪些開源工具
 
-以下都是我覺得很好用的 GitHub 開源工具，滲透測試的時候也經常使用。
+以下都是我覺得很好用的 GitHub 開源工具，[滲透測試](/2024/04/30/noob-to-OSCP/)的時候也經常使用。
 
-<font color="red">再次提醒：檢測僅能用於你自有或已獲授權的資產。</font>
+<span style="color: #e74c3c; font-weight: 600;">再次提醒：檢測僅能用於你自有或已獲授權的資產。</span>
 
 ### 還原／驗證（PoC，僅限自有或授權資產）
 
@@ -202,7 +203,7 @@ A：不行。未經授權掃描可能違法，請改為通報對方。
 | [DotGit](https://github.com/davtur19/DotGit) | 開源瀏覽器擴充，正常瀏覽網站時，會自動幫你偵測該站是否暴露 .git，並在發現時通知你。<br>（注意：檢查別人網站是否 .git 洩漏可能有違法之虞） |
 | [GitHacker](https://github.com/WangYihang/GitHacker) | 能還原出歷史 Commit，便於做機敏資訊回溯。 |
 
-![GitHacker](/images/git-leak/07-GitHacker.gif)
+![開源工具 GitHacker 自動還原網站 .git 目錄與歷史提交紀錄示範動畫](/images/git-leak/07-GitHacker.gif)
 工具 GitHacker Demo / 圖片來源：[GitHacker](https://github.com/wangyihang/githacker)
 
 ---

@@ -424,6 +424,7 @@ anchor:
   # Click the headline to scroll and update the anchor
   click_to_scroll: false
 
+# 圖片下方顯示 alt 當圖說(走查證路徑的截圖需要標出處與看點)
 photofigcaption: false
 
 copy:
@@ -491,7 +492,8 @@ search:
   # Local Search
   local_search:
     # Preload the search data when the page loads.
-    preload: true
+    # 停用預載以省去每次載入頁面額外下載約 212 KB 的 search.xml，點開搜尋框時再按需載入
+    preload: false
     # Show top n results per article, show all results by setting to -1
     top_n_per_article: 1
     # Unescape html strings to the readable one.

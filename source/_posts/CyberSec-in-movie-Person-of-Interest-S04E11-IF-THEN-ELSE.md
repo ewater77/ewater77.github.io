@@ -1,5 +1,5 @@
 ---
-title: 你是不是要玩死我呀 - 疑犯追蹤 Person of Interest S04E11 (IF-THEN-ELSE)
+title: "疑犯追蹤 Person of Interest S04E11：Shellshock 漏洞（CVE-2014-6271）實測"
 date: 2024-05-02 00:56:04
 updated: 2026-08-01 11:03:06
 tags: 
@@ -8,12 +8,16 @@ tags:
     - 看電影學資安
     - drama
     - Person of Interest
-description: "看電影學資安：疑犯追蹤 S04E11 劇中出現的 Shellshock（CVE-2014-6271）攻擊指令，分析這段 PoC 的正確性與實際可利用性，順便吐槽戲劇裡的駭客畫面。"
+    - Shellshock
+    - 滲透測試
+    - 漏洞分析
+description: "看電影學資安：拆解《疑犯追蹤》S04E11（IF-THEN-ELSE）出現的 Bash Shellshock 漏洞（CVE-2014-6271）指令，手把手用 Vulhub Docker 與 Burp Suite 實測驗證 PoC、攻擊原理與修補方式。"
 categories:
     - 看電影學資安
 series: 看電影學資安
 noticeOutdate: false
 cover: /images/CyberSec-in-movie-Person-of-Interest-S04E11(IF-THEN-ELSE)/3.webp
+og_image: /images/og/person-of-interest-s04e11.jpg
 ---
 ![疑犯追蹤劇照，主角 Finch 與 Reese 於城市街頭](/images/CyberSec-in-movie-Person-of-Interest-S04E11(IF-THEN-ELSE)/1.webp)
 
@@ -39,7 +43,7 @@ cover: /images/CyberSec-in-movie-Person-of-Interest-S04E11(IF-THEN-ELSE)/3.webp
 
 而我們這次所要講的是在第4季第11集中的部分，他們遇到前所未有的強敵 — 另外一個人工智慧Samaritan，Samaritan想運用他的資源與技術造成美國股市的崩盤，Harold他們為了不讓世界造成恐慌即全力阻止Samaritan，但為了阻止Samaritan必須進交易所安裝反制的程式駭入系統，殊不知此為Samaritan的陷阱，就在他們被困住的時候The Machine運用他強力的模擬功能預測最可行的逃脫方案，其中一個模擬方案便是請懂電腦的Finch小組去解鎖電梯，較為不懂電腦技術的Reese小組去安裝程式，結果在Reese輸入駭客程式的畫面竟然出現了資安人應該都很熟悉的指令
 
-```base
+```bash
 env x='(){ :;}; echo vulnerable' bash-c
 ```
 
@@ -49,7 +53,7 @@ env x='(){ :;}; echo vulnerable' bash-c
 
 ## 這段 PoC 有什麼問題
 
-這個不就是2014年9月紅極一時[CVSSSv2滿分10分](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2014-6271)的大漏洞[shellshock](https://www.ithome.com.tw/tags/shellshock)(CVE-2014–6271)嗎？但是仔細一看，發現以下幾個問題：
+這個不就是2014年9月紅極一時[CVSS v2 滿分 10 分](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2014-6271)的大漏洞[shellshock](https://www.ithome.com.tw/tags/shellshock)(CVE-2014-6271)嗎？但是仔細一看，發現以下幾個問題：
 
 雖然畫面上還沒輸入完，但怎麼在被好幾支槍指著的危急時刻還在輸入僅僅只是驗證是否存在漏洞實際上並無攻擊能力的 [PoC(Proof of concept)](https://zh.wikipedia.org/wiki/%E6%A6%82%E5%BF%B5%E9%AA%8C%E8%AF%81) 呢，此 PoC 在已經拿到可以下bash的情況下是沒有辦法有更深度的利用，頂多知道bash存在shellshock漏洞，Finch是不是嫉妒Reese太帥想搞死他呀(((ﾟДﾟ;)))
 看更仔細發現 bash-c 中間少個空白耶！這樣的 PoC 可能沒辦法正常運行，我們等一下做個測試看看
@@ -88,7 +92,7 @@ windows cmd亂輸入。圖片來源：台灣連續劇-天下女人心劇照
 # Install package curl, git
 sudo apt install curl, git, net-tools -y
 # Download vulhub docker
-cd ~/Donwloads && sudo git clone https://github.com/vulhub/vulhub.git
+cd ~/Downloads && sudo git clone https://github.com/vulhub/vulhub.git
 ```
 
 接下來是官方的建議，我小量修改
@@ -187,6 +191,6 @@ shellshock原理。圖片來源：OWASP
 文章就先寫到這邊，如果小夥伴們對資安有興趣或者想分享電影或劇集也可以在ISDA的[Line](https://line.me/ti/g2/SNoL28VLRMkim1zj8VNP9A)或[Telegram](https://t.me/ISDATW)找到我，與我的小夥伴們一起學資安！
 
 參考：
-* https://personofinterest.fandom.com/wiki/If-Then-Else
-* https://devco.re/blog/2014/09/30/shellshock-CVE-2014-6271/
-* https://timhsu.chroot.org/2014/10/bash-shellshock.html
+* [Person of Interest Wiki：If-Then-Else 劇集資料](https://personofinterest.fandom.com/wiki/If-Then-Else)
+* [DEVCORE：關於 Bash 漏洞 Shellshock（CVE-2014-6271）詳細分析](https://devco.re/blog/2014/09/30/shellshock-CVE-2014-6271/)
+* [TimHsu：Bash Shellshock 漏洞整理筆記](https://timhsu.chroot.org/2014/10/bash-shellshock.html)

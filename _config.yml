@@ -5,8 +5,8 @@
 # Site
 title: Walter's Blog
 subtitle: '一位喜歡駭客技術、遊戲及追劇的工程師'
-description: '適合新手的資訊安全及生活雜記'
-keywords: security,資訊安全,資安,遊戲評論,影片評論
+description: 'Walter 的資訊安全技術部落格：涵蓋 AI 資安、Prompt Injection、滲透測試、OSCP 考照、防詐騙與「看電影學資安」系列，用好懂的方式建立實用資安意識。'
+keywords: 資訊安全,資安,AI 資安,Prompt Injection,OWASP LLM,滲透測試,OSCP,防詐騙,看電影學資安,security
 author: Walter
 language: zh-TW
 timezone: 'Asia/Taipei'
@@ -71,7 +71,7 @@ tag_map:
 
 # Metadata elements
 ## https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta
-meta_generator: true
+meta_generator: false
 
 # Date / Time format
 ## Hexo uses Moment.js to parse and display date
@@ -109,18 +109,22 @@ deploy:
 # hexo-generator-sitemap
 sitemap:
   path: sitemap.xml
-  rel: false
-  tags: true
+  rel: true
+  tags: false
   categories: true
 
 # hexo-generator-feed
 feed:
   enable: true
-  type: atom
-  path: atom.xml
-  limit: 20
+  type:
+    - atom
+    - rss2
+  path:
+    - atom.xml
+    - rss2.xml
+  limit: 0
   hub:
-  content:
+  content: true
   content_limit: 140
   content_limit_delim: ' '
   order_by: -date

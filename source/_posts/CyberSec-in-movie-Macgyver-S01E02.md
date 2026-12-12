@@ -1,5 +1,5 @@
 ---
-title: 你的WiFi就是我的WiFi - 新百戰天龍 MacGyver 第一季 第二集 S01E02
+title: "你的 WiFi 就是我的 WiFi - 馬蓋先 MacGyver S01E02：WEP、WPA2 與 WPS 破解"
 date: 2024-05-01 21:49:30
 updated: 2026-08-01 11:03:06
 tags: 
@@ -8,12 +8,15 @@ tags:
     - 看電影學資安
     - drama
     - Macgyver
-description: "看電影學資安：從新版馬蓋先 S01E02 的入侵劇情，介紹無線網路攻擊手法，包括 WEP 弱點、WPA/WPA2 密碼破解、WPS 與 Pixie Dust 攻擊，以及安全架設 AP 的建議。"
+    - Wi-Fi 安全
+    - 滲透測試
+description: "看電影學資安：從新版馬蓋先《新百戰天龍》MacGyver S01E02 入侵橋段解析無線網路攻擊手法，包含 WEP 弱點、WPA/WPA2 字典攻擊與 Aircrack-ng、WPS Pixie Dust、彩虹表誤區與 AP 防護建議。"
 categories:
     - 看電影學資安
 series: 看電影學資安
 noticeOutdate: false
 cover: /images/CyberSec-in-movie-Macgyver-S01E02/3.webp
+og_image: /images/og/macgyver-s01e02.jpg
 ---
 
 各位忠實粉絲久等了，第二篇看電影學資安來囉～ (哪來的粉絲?)，這次要討論的一樣是讓某些人覺得相見不如懷念的馬蓋先，不過我還是認為此片沒大家說得那麼差啦XD 因為意外的被同事發現我在這邊寫廢文，只好認真的多寫一點技術了Orz
@@ -105,4 +108,4 @@ Even the mightiest of obstacles has a weakness. It just may not be easy to ident
 
 ![馬蓋先設法開門並道出弱點哲學台詞的劇照](/images/CyberSec-in-movie-Macgyver-S01E02/15.webp)
 
-下次大家想看那部影片呢，歡迎大家到ISDA的粉絲團告訴我們～ 或與我們討論，我們下次見囉 (揮手
+下次大家想看那部影片呢，歡迎大家到 [ISDA 的粉絲團](https://www.facebook.com/ISDA.tw/)告訴我們～ 或與我們討論，我們下次見囉 (揮手
